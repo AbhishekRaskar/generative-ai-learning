@@ -1,9 +1,19 @@
+"""
+Learning checkpoint:
+An interactive terminal chat using Google's Gemini model through LangChain.
+
+What it demonstrates:
+- Loading a GEMINI API key from environment variables
+- Initializing ChatGoogleGenerativeAI
+- Sending a prompt and reading response.content
+
+Revision note:
+Each input is independent in this version. Conversation history is introduced
+in Chatbot.py and the Streamlit UI example.
+"""
+
 from dotenv import load_dotenv
 import os
-
-
-# chat model import init_chat_model
-# from langchain.chat_models import init_chat_model
 
 
 # model class import
@@ -13,10 +23,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 load_dotenv()
 # print("GEMINI_API_KEY:", os.getenv("GEMINI_API_KEY"))
 
-# chat model initialization
-# model = init_chat_model("google_genai:gemini-2.5-flash")
-
-# model class initialization
+# ChatGoogleGenerativeAI sends prompts to Google's Gemini chat API.
 model = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 while True:

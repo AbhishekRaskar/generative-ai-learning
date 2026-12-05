@@ -1,3 +1,22 @@
+"""
+Learning checkpoint:
+A Mistral-powered Streamlit chatbot with:
+- Persistent in-memory session history
+- User-selectable assistant tones
+- A styled dark chat interface
+- Clear-conversation and exit behavior
+
+What it demonstrates:
+- Streamlit session_state for browser-session memory
+- LangChain message types
+- Rendering chats with st.chat_message()
+- Applying and changing a system prompt
+
+Revision note:
+Streamlit reruns the script when UI actions occur, so session_state preserves
+data that should survive those reruns.
+"""
+
 import streamlit as st
 from dotenv import load_dotenv
 

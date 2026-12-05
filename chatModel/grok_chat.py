@@ -1,3 +1,14 @@
+"""
+Learning checkpoint:
+This terminal chatbot uses Groq's hosted OpenAI-compatible model via LangChain.
+
+What it demonstrates:
+- Loading provider credentials with dotenv
+- Initializing a ChatGroq model
+- Using a while loop for repeated user prompts
+- Filtering blank input and handling "exit"
+"""
+
 import dotenv
 import os
 dotenv.load_dotenv()
@@ -8,10 +19,7 @@ dotenv.load_dotenv()
 # model class import
 from langchain_groq import ChatGroq
 
-# chat model initialization
-# model = init_chat_model("groq:openai/gpt-oss-120b")
-
-# model class initialization
+# ChatGroq is the provider-specific LangChain wrapper used here.
 model = ChatGroq(model="openai/gpt-oss-120b")
 
 while True:
