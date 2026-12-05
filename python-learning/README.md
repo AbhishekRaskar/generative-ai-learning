@@ -20,19 +20,6 @@ Only the current day's task is prepared. We will add the next day's task after
 you finish the current one. Beginner DSA will come after Python functions and
 collections, so you can focus on learning Python first.
 
-## Start here: Day 02
-
-Open [day-02/lesson.md](./day-02/lesson.md), then complete
-[day-02/task.py](./day-02/task.py).
-
-Run it from the repository root:
-
-```powershell
-python .\python-learning\day-02\task.py
-```
-
-These lessons use built-in Python features, so no extra packages are needed.
-
 ## Daily notes
 
 We will keep notes about the Python learning sessions in
