@@ -7,4 +7,5 @@ We will update this log as we work through each day's task together.
 | 01 | `input()`, type conversion, and f-strings | Complete | Completed `day-01/lesson.md`: read the user's age, converted it with `int()`, calculated next year's age, and printed the greeting with an f-string. Verified with age `25`, which produced `26` for next year. |
 | 02 | Comparisons and `if`/`elif`/`else` | Complete | Completed `day-02/lesson.md`: converted the entered age to an integer and used `if`/`elif`/`else` to classify it as child, teenager, or adult. Verified ages `12`, `15`, and `20`. |
 | 03 | `for` loops and `range()` | Complete | Completed `day-03/lesson.md`: converted a limit to an integer and used `for` with `range()` to print numbers from `1` through the limit, followed by `Finished!`. |
+| 04 | `while` loops | Complete | Completed `day-04/lesson.md`: created a counter, converted a user-entered limit to an integer, and used a `while` loop to print numbers through the limit. |
 
