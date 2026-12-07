@@ -7,5 +7,6 @@ langchain-groq
 langgraph
 streamlit
 langchain-mistralai
+langchain-openai
 
 langchain_huggingface 
