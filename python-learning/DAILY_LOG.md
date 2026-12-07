@@ -8,4 +8,5 @@ We will update this log as we work through each day's task together.
 | 02 | Comparisons and `if`/`elif`/`else` | Complete | Completed `day-02/lesson.md`: converted the entered age to an integer and used `if`/`elif`/`else` to classify it as child, teenager, or adult. Verified ages `12`, `15`, and `20`. |
 | 03 | `for` loops and `range()` | Complete | Completed `day-03/lesson.md`: converted a limit to an integer and used `for` with `range()` to print numbers from `1` through the limit, followed by `Finished!`. |
 | 04 | `while` loops | Complete | Completed `day-04/lesson.md`: created a counter, converted a user-entered limit to an integer, and used a `while` loop to print numbers through the limit. |
+| 05 | Python lists | Complete | Completed `day-05/lesson.md`: created a fruit list, appended `"mango"`, accessed index `0`, printed the list length, and looped over every fruit. |
 
