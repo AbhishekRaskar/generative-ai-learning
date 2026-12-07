@@ -34,4 +34,4 @@ while True:
         break
     elif text.strip() != "":
         response = model.invoke(text)
-        print("Chatbot : ", response.content)
+        print("Chatbot : ", response.text)
