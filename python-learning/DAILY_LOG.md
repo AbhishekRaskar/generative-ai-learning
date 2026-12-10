@@ -9,4 +9,6 @@ We will update this log as we work through each day's task together.
 | 03 | `for` loops and `range()` | Complete | Completed `day-03/lesson.md`: converted a limit to an integer and used `for` with `range()` to print numbers from `1` through the limit, followed by `Finished!`. |
 | 04 | `while` loops | Complete | Completed `day-04/lesson.md`: created a counter, converted a user-entered limit to an integer, and used a `while` loop to print numbers through the limit. |
 | 05 | Python lists | Complete | Completed `day-05/lesson.md`: created a fruit list, appended `"mango"`, accessed index `0`, printed the list length, and looped over every fruit. |
+| 06 | Python dictionaries | Complete | Completed `day-06/lesson.md`: created and accessed dictionaries, added a `"city"` key, printed the updated dictionary, and looped through its keys and values. |
+| 07 | Python functions | In progress | Prepared `day-07/lesson.md` and `day-07/task.py` for translating JavaScript function basics into Python `def` syntax. |
 
