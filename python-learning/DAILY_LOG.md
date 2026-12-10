@@ -12,4 +12,5 @@ We will update this log as we work through each day's task together.
 | 06 | Python dictionaries | Complete | Completed `day-06/lesson.md`: created and accessed dictionaries, added a `"city"` key, printed the updated dictionary, and looped through its keys and values. |
 | 07 | Python functions | Complete | Completed `day-07/lesson.md`: defined a `greet()` function, accepted a name, called the function, and printed the returned greeting. Verified the output `Hello, Abhi!`. |
 | 08 | Tuples and unpacking | Complete | Completed `day-08/lesson.md`: created and printed a tuple, then unpacked it into `x` and `y`. Verified output `(10, 20)`, `10`, and `20`. |
+| 09 | Sets and membership | Complete | Completed `day-09/lesson.md`: created a set with duplicate values, added an item, checked membership, printed its length, and iterated over its values. Verified the duplicate was removed, membership was `True`, and the set length was `3`. |
 
