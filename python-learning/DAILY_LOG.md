@@ -13,4 +13,5 @@ We will update this log as we work through each day's task together.
 | 07 | Python functions | Complete | Completed `day-07/lesson.md`: defined a `greet()` function, accepted a name, called the function, and printed the returned greeting. Verified the output `Hello, Abhi!`. |
 | 08 | Tuples and unpacking | Complete | Completed `day-08/lesson.md`: created and printed a tuple, then unpacked it into `x` and `y`. Verified output `(10, 20)`, `10`, and `20`. |
 | 09 | Sets and membership | Complete | Completed `day-09/lesson.md`: created a set with duplicate values, added an item, checked membership, printed its length, and iterated over its values. Verified the duplicate was removed, membership was `True`, and the set length was `3`. |
+| 10 | List indexing and slicing | In progress | Prepared `day-10/lesson.md` and `day-10/task.py` to practice positive and negative indexes and slicing list ranges. |
 
