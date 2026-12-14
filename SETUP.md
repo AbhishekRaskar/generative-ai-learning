@@ -11,6 +11,7 @@ step does and the commands needed to run the learning files on Windows.
 | `uv` | Creates and manages the project environment and installs dependencies quickly |
 | Virtual environment | Keeps this project's Python packages separate from other projects |
 | `requirements.txt` | Lists the Python packages used by this repository |
+| Transformers and PyTorch | Run the local Hugging Face model example |
 | `.env` | Stores private API keys without putting them directly in source code |
 | Streamlit | Runs `GoodChatBotUI.py` in a browser |
 
@@ -120,6 +121,9 @@ python .\chatModel\LocallyHuggingFaceModel.py
 
 The first run may download the model and take time. Local execution also uses
 your computer's RAM and disk space.
+The `transformers` and `torch` packages required by this example are included
+in `requirements.txt`; install them with the setup command above if they are
+missing.
 
 Run the Hugging Face hosted API example:
 
@@ -220,6 +224,10 @@ Activate the environment and install the requirements again:
 .\.venv\Scripts\Activate.ps1
 uv pip install -r requirements.txt
 ```
+
+The local Hugging Face example requires both `transformers` and `torch`. If
+you installed requirements before those packages were added, run the command
+above again in the same virtual environment used to run the script.
 
 ### Script reports a missing API key
 

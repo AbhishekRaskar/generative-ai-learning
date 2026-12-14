@@ -14,5 +14,6 @@ We will update this log as we work through each day's task together.
 | 08 | Tuples and unpacking | Complete | Completed `day-08/lesson.md`: created and printed a tuple, then unpacked it into `x` and `y`. Verified output `(10, 20)`, `10`, and `20`. |
 | 09 | Sets and membership | Complete | Completed `day-09/lesson.md`: created a set with duplicate values, added an item, checked membership, printed its length, and iterated over its values. Verified the duplicate was removed, membership was `True`, and the set length was `3`. |
 | 10 | List indexing and slicing | Complete | Completed `day-10/lesson.md`: accessed list items with positive and negative indexes and extracted ranges with slicing. Verified the first item `red`, last item `yellow`, first slice `['red', 'green']`, and middle slice `['green', 'blue']`. |
-| 11 | String methods and formatting | In progress | Prepared `day-11/lesson.md` and `day-11/task.py` to practice changing string case, trimming whitespace, splitting text, and joining values. |
+| 11 | String methods and formatting | Complete | Completed `day-11/lesson.md`: stored the stripped name, printed it in uppercase and lowercase, split and joined the sentence, and formatted a greeting. Verified the output, including `Hello, Abhishek!`. |
+| 12 | List comprehensions | In progress | Prepared `day-12/lesson.md` and `day-12/task.py` to practice creating lists with expressions and filtering values in one line. |
 
