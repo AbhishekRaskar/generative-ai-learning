@@ -16,5 +16,6 @@ We will update this log as we work through each day's task together.
 | 10 | List indexing and slicing | Complete | Completed `day-10/lesson.md`: accessed list items with positive and negative indexes and extracted ranges with slicing. Verified the first item `red`, last item `yellow`, first slice `['red', 'green']`, and middle slice `['green', 'blue']`. |
 | 11 | String methods and formatting | Complete | Completed `day-11/lesson.md`: stored the stripped name, printed it in uppercase and lowercase, split and joined the sentence, and formatted a greeting. Verified the output, including `Hello, Abhishek!`. |
 | 12 | List comprehensions | Complete | Completed `day-12/lesson.md`: created a doubled list, filtered even numbers, and generated language-name lengths with comprehensions. Verified the output, including doubled values and lengths. |
-| 13 | Exceptions and safe input | In progress | Prepared `day-13/lesson.md` and `day-13/task.py` to practice `try`/`except` blocks and handling invalid numeric input. |
+| 13 | Exceptions and safe input | Complete | Completed `day-13/lesson.md`: used `try`/`except ValueError` to handle invalid integer input and an `else` block for successful input. Verified numeric and non-numeric input paths. |
+| 14 | Modules and imports | Complete | Completed `day-14/lesson.md`: imported `random` and `math`, generated a random integer, calculated a square root, and imported `pi` directly. Verified the output and random range. |
 
