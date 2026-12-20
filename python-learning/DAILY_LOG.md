@@ -15,5 +15,6 @@ We will update this log as we work through each day's task together.
 | 09 | Sets and membership | Complete | Completed `day-09/lesson.md`: created a set with duplicate values, added an item, checked membership, printed its length, and iterated over its values. Verified the duplicate was removed, membership was `True`, and the set length was `3`. |
 | 10 | List indexing and slicing | Complete | Completed `day-10/lesson.md`: accessed list items with positive and negative indexes and extracted ranges with slicing. Verified the first item `red`, last item `yellow`, first slice `['red', 'green']`, and middle slice `['green', 'blue']`. |
 | 11 | String methods and formatting | Complete | Completed `day-11/lesson.md`: stored the stripped name, printed it in uppercase and lowercase, split and joined the sentence, and formatted a greeting. Verified the output, including `Hello, Abhishek!`. |
-| 12 | List comprehensions | In progress | Prepared `day-12/lesson.md` and `day-12/task.py` to practice creating lists with expressions and filtering values in one line. |
+| 12 | List comprehensions | Complete | Completed `day-12/lesson.md`: created a doubled list, filtered even numbers, and generated language-name lengths with comprehensions. Verified the output, including doubled values and lengths. |
+| 13 | Exceptions and safe input | In progress | Prepared `day-13/lesson.md` and `day-13/task.py` to practice `try`/`except` blocks and handling invalid numeric input. |
 
