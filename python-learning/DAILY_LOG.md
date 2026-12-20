@@ -18,4 +18,6 @@ We will update this log as we work through each day's task together.
 | 12 | List comprehensions | Complete | Completed `day-12/lesson.md`: created a doubled list, filtered even numbers, and generated language-name lengths with comprehensions. Verified the output, including doubled values and lengths. |
 | 13 | Exceptions and safe input | Complete | Completed `day-13/lesson.md`: used `try`/`except ValueError` to handle invalid integer input and an `else` block for successful input. Verified numeric and non-numeric input paths. |
 | 14 | Modules and imports | Complete | Completed `day-14/lesson.md`: imported `random` and `math`, generated a random integer, calculated a square root, and imported `pi` directly. Verified the output and random range. |
+| 15 | File input and output | Complete | Completed `day-15/lesson.md` and `day-15/task.py`: wrote text to a file, appended another line, read the contents, and printed them. |
+| 16 | Classes and objects | In progress | Prepared `day-16/lesson.md` and `day-16/task.py` to practice defining a class, initializing an object, and calling a method. |
 
