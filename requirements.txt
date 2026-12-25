@@ -10,3 +10,5 @@ langchain-mistralai
 langchain-openai
 
 langchain_huggingface 
+transformers
+torch

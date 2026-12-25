@@ -13,5 +13,12 @@ We will update this log as we work through each day's task together.
 | 07 | Python functions | Complete | Completed `day-07/lesson.md`: defined a `greet()` function, accepted a name, called the function, and printed the returned greeting. Verified the output `Hello, Abhi!`. |
 | 08 | Tuples and unpacking | Complete | Completed `day-08/lesson.md`: created and printed a tuple, then unpacked it into `x` and `y`. Verified output `(10, 20)`, `10`, and `20`. |
 | 09 | Sets and membership | Complete | Completed `day-09/lesson.md`: created a set with duplicate values, added an item, checked membership, printed its length, and iterated over its values. Verified the duplicate was removed, membership was `True`, and the set length was `3`. |
-| 10 | List indexing and slicing | In progress | Prepared `day-10/lesson.md` and `day-10/task.py` to practice positive and negative indexes and slicing list ranges. |
+| 10 | List indexing and slicing | Complete | Completed `day-10/lesson.md`: accessed list items with positive and negative indexes and extracted ranges with slicing. Verified the first item `red`, last item `yellow`, first slice `['red', 'green']`, and middle slice `['green', 'blue']`. |
+| 11 | String methods and formatting | Complete | Completed `day-11/lesson.md`: stored the stripped name, printed it in uppercase and lowercase, split and joined the sentence, and formatted a greeting. Verified the output, including `Hello, Abhishek!`. |
+| 12 | List comprehensions | Complete | Completed `day-12/lesson.md`: created a doubled list, filtered even numbers, and generated language-name lengths with comprehensions. Verified the output, including doubled values and lengths. |
+| 13 | Exceptions and safe input | Complete | Completed `day-13/lesson.md`: used `try`/`except ValueError` to handle invalid integer input and an `else` block for successful input. Verified numeric and non-numeric input paths. |
+| 14 | Modules and imports | Complete | Completed `day-14/lesson.md`: imported `random` and `math`, generated a random integer, calculated a square root, and imported `pi` directly. Verified the output and random range. |
+| 15 | File input and output | Complete | Completed `day-15/lesson.md` and `day-15/task.py`: wrote text to a file, appended another line, read the contents, and printed them. |
+| 16 | Classes and objects | Complete | Completed `day-16/lesson.md` and `day-16/task.py`: defined a `Dog` class, initialized a `"Milo"` object, and called its `bark()` method. Verified output: `Milo` and `Milo says woof!`. |
+| 17 | Inheritance | In progress | Prepared `day-17/lesson.md` and `day-17/task.py` to practice parent and child classes, `super()`, inherited methods, and new child attributes and methods. |
 
